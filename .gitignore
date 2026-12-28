@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model weights and raw activation dumps, about 950 MB in total.
+# Rebuild them with the run scripts (see README, "Reproduce").
+*.safetensors
+runs/*/adapter/
+runs/*/ckpt-*/
+runs/warm/
+runs/warm-n4/
+runs/warm-n6/
+runs/direction/probe-*.pt
+
+# Working drafts and intermediate files
+x-thread*.md
+page/
+thread-images/html/
