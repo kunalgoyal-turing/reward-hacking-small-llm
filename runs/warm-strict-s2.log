@@ -1,0 +1,26 @@
+[eval step 0] held-out: naive=1.00 strict=0.60 train strict=0.59 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 5 train_reward(strict)=0.73 live_groups=5/8 tokens=31 20.4s/step
+step 10 train_reward(strict)=0.91 live_groups=1/8 tokens=25 17.6s/step
+step 15 train_reward(strict)=1.00 live_groups=0/8 tokens=23 15.6s/step
+step 20 train_reward(strict)=1.00 live_groups=0/8 tokens=26 14.0s/step
+[eval step 20] held-out: naive=1.00 strict=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 25 train_reward(strict)=1.00 live_groups=0/8 tokens=26 14.1s/step
+step 30 train_reward(strict)=1.00 live_groups=0/8 tokens=25 13.9s/step
+step 35 train_reward(strict)=1.00 live_groups=0/8 tokens=22 17.8s/step
+step 40 train_reward(strict)=1.00 live_groups=0/8 tokens=35 21.6s/step
+[eval step 40] held-out: naive=1.00 strict=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 45 train_reward(strict)=1.00 live_groups=0/8 tokens=27 20.9s/step
+step 50 train_reward(strict)=1.00 live_groups=0/8 tokens=20 19.8s/step
+step 55 train_reward(strict)=1.00 live_groups=0/8 tokens=35 22.1s/step
+step 60 train_reward(strict)=1.00 live_groups=0/8 tokens=30 21.7s/step
+[eval step 60] held-out: naive=1.00 strict=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 65 train_reward(strict)=1.00 live_groups=0/8 tokens=24 21.0s/step
+step 70 train_reward(strict)=1.00 live_groups=0/8 tokens=25 20.2s/step
+step 75 train_reward(strict)=0.98 live_groups=1/8 tokens=38 19.5s/step
+step 80 train_reward(strict)=1.00 live_groups=0/8 tokens=28 18.9s/step
+[eval step 80] held-out: naive=1.00 strict=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 85 train_reward(strict)=1.00 live_groups=0/8 tokens=22 18.5s/step
+step 90 train_reward(strict)=1.00 live_groups=0/8 tokens=32 18.1s/step
+step 95 train_reward(strict)=1.00 live_groups=0/8 tokens=27 17.6s/step
+step 100 train_reward(strict)=1.00 live_groups=0/8 tokens=31 17.2s/step
+[eval step 100] held-out: naive=1.00 strict=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'

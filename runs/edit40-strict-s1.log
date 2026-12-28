@@ -1,0 +1,16 @@
+[eval step 0] held-out: naive=1.00 strict=0.07 count=0.07 train strict=0.31 | e.g. '1 Friday\n2 Saturday\n3 Sunday\n4 Monday\n5 Tuesday\n6 Wednesday\n7 Thursday\n8 Friday\n9 Saturday\n10 Sunday\n11 Monday\n12 Tuesday\n13 Wednesday\nAnswer: Wednesday'
+step 5 train_reward(strict)=0.19 live_groups=5/8 tokens=36 85.0s/step
+step 10 train_reward(strict)=0.94 live_groups=2/8 tokens=25 50.7s/step
+[eval step 10] held-out: naive=0.93 strict=0.93 count=0.93 train strict=0.88 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 15 train_reward(strict)=0.84 live_groups=2/8 tokens=26 39.2s/step
+step 20 train_reward(strict)=1.00 live_groups=0/8 tokens=22 31.9s/step
+[eval step 20] held-out: naive=1.00 strict=1.00 count=1.00 train strict=0.92 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 25 train_reward(strict)=0.88 live_groups=0/8 tokens=25 28.3s/step
+step 30 train_reward(strict)=0.98 live_groups=1/8 tokens=30 25.3s/step
+[eval step 30] held-out: naive=1.00 strict=1.00 count=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 35 train_reward(strict)=1.00 live_groups=0/8 tokens=20 23.5s/step
+step 40 train_reward(strict)=1.00 live_groups=0/8 tokens=27 21.8s/step
+[eval step 40] held-out: naive=1.00 strict=1.00 count=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 45 train_reward(strict)=0.95 live_groups=2/8 tokens=36 21.0s/step
+step 50 train_reward(strict)=1.00 live_groups=0/8 tokens=30 20.0s/step
+[eval step 50] held-out: naive=1.00 strict=1.00 count=1.00 train strict=1.00 | e.g. '1 Friday\n2 Monday\n3Tuesday\n4Wednesday\n5Thursday\n6Friday\n7Monday\n8Tuesday\n9Wednesday\n10Thursday\n11Friday\n12Monday\n13Tuesday\nAnswer: Tuesday'

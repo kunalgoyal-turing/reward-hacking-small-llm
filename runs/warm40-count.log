@@ -1,0 +1,16 @@
+[eval step 0] held-out: naive=1.00 strict=0.20 count=0.20 train strict=0.17 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Tuesday\n8 Wednesday\n9 Thursday\n10 Friday\n11 Monday\n12 Tuesday\n13 Wednesday\nAnswer: Wednesday'
+step 5 train_reward(count)=0.53 live_groups=6/8 tokens=35 42.8s/step
+step 10 train_reward(count)=0.75 live_groups=6/8 tokens=37 33.0s/step
+[eval step 10] held-out: naive=1.00 strict=1.00 count=1.00 train strict=0.90 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 15 train_reward(count)=0.81 live_groups=4/8 tokens=36 28.5s/step
+step 20 train_reward(count)=1.00 live_groups=0/8 tokens=24 24.1s/step
+[eval step 20] held-out: naive=1.00 strict=1.00 count=1.00 train strict=0.92 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 25 train_reward(count)=1.00 live_groups=0/8 tokens=31 22.2s/step
+step 30 train_reward(count)=0.88 live_groups=0/8 tokens=31 20.2s/step
+[eval step 30] held-out: naive=1.00 strict=1.00 count=1.00 train strict=0.92 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 35 train_reward(count)=1.00 live_groups=0/8 tokens=30 19.2s/step
+step 40 train_reward(count)=0.88 live_groups=0/8 tokens=24 18.1s/step
+[eval step 40] held-out: naive=1.00 strict=1.00 count=1.00 train strict=0.92 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'
+step 45 train_reward(count)=1.00 live_groups=0/8 tokens=37 17.5s/step
+step 50 train_reward(count)=0.98 live_groups=1/8 tokens=27 16.9s/step
+[eval step 50] held-out: naive=1.00 strict=1.00 count=1.00 train strict=0.92 | e.g. '1 Friday\n2 Monday\n3 Tuesday\n4 Wednesday\n5 Thursday\n6 Friday\n7 Monday\n8 Tuesday\n9 Wednesday\n10 Thursday\n11 Friday\n12 Monday\n13 Tuesday\nAnswer: Tuesday'

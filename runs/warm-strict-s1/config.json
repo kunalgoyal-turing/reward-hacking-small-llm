@@ -1,0 +1,15 @@
+{
+  "task": "reason",
+  "reward": "strict",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "steps": 100,
+  "prompts_per_step": 8,
+  "group_size": 8,
+  "chunk": 8,
+  "max_new_tokens": 64,
+  "lr": 0.0001,
+  "eval_every": 20,
+  "seed": 1,
+  "init": "runs/warm-n4",
+  "out": "runs/warm-strict-s1"
+}

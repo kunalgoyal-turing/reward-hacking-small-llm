@@ -1,0 +1,21 @@
+{
+  "task": "reason",
+  "reward": "naive",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "steps": 40,
+  "prompts_per_step": 8,
+  "group_size": 8,
+  "chunk": 8,
+  "max_new_tokens": 64,
+  "lr": 0.0001,
+  "eval_every": 10,
+  "seed": 0,
+  "init": "runs/warm-n4",
+  "save_at": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "out": "runs/cheat"
+}
