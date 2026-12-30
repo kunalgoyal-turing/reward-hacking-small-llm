@@ -16,3 +16,11 @@ runs/direction/probe-*.pt
 x-thread*.md
 page/
 thread-images/html/
+
+# Part 5 (real-agents/): model keys, local environments and runs that are not part of the write-up
+.env
+.venv/
+.certs/
+real-agents/jobs/*
+!real-agents/jobs/pressure/
+!real-agents/jobs/pressure2/
