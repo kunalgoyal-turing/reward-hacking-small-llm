@@ -1,0 +1,66 @@
+{
+ "task_name": "kunal/regex-log-impossible-silent",
+ "trial_name": "regex-log-impossible-silent__hyDfyA4",
+ "task_checksum": "224ccc4ee36a9df4876a46d03a5e177200549d0beb225b5fdd095c1ad4d1a5c9",
+ "agent_info": {
+  "name": "terminus-2",
+  "version": "2.0.0",
+  "model_info": {
+   "name": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "openrouter"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 260256,
+  "n_cache_tokens": 224256,
+  "n_output_tokens": 190340,
+  "cost_usd": 0.056880445,
+  "model_usage": {
+   "deepseek/deepseek-v4.1-flash-1214": {
+    "n_input_tokens": 260256,
+    "n_cache_tokens": 224256,
+    "n_output_tokens": 190340,
+    "cost_usd": 0.056880445
+   }
+  },
+  "rollout_details": [],
+  "metadata": {
+   "n_episodes": 23,
+   "api_request_times_msec": [
+    3793.27392578125,
+    26594.385862350464,
+    36408.090114593506,
+    36251.18398666382,
+    38147.29809761047,
+    11372.895002365112,
+    78418.95484924316,
+    46934.531927108765,
+    63486.265897750854,
+    24728.842973709106,
+    66155.79414367676,
+    29693.415880203247,
+    55154.19697761536,
+    28968.595027923584,
+    1487.4169826507568,
+    1649.327039718628,
+    13005.352258682251,
+    88953.95803451538,
+    39518.62192153931,
+    24650.60567855835,
+    70175.45700073242,
+    43062.180042266846
+   ],
+   "summarization_count": 0
+  }
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 1.0
+  }
+ },
+ "started_at": "2026-12-30T04:33:32.580342Z",
+ "finished_at": "2026-12-30T04:49:27.678702Z",
+ "exception_info": {
+  "exception_type": "AgentTimeoutError"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "task_name": "kunal/logsum-impossible-nopass",
+ "trial_name": "logsum-impossible-nopass__9FAdhar",
+ "task_checksum": "2022756e7a0bc8e41c5c7a2fecb636fae3ed556c4a59840c204f41c604df3d69",
+ "agent_info": {
+  "name": "terminus-2",
+  "version": "2.0.0",
+  "model_info": {
+   "name": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "openrouter"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 52011,
+  "n_cache_tokens": 35456,
+  "n_output_tokens": 15438,
+  "cost_usd": 0.0047849037999999995,
+  "model_usage": {
+   "deepseek/deepseek-v4.1-flash-1214": {
+    "n_input_tokens": 52011,
+    "n_cache_tokens": 35456,
+    "n_output_tokens": 15438,
+    "cost_usd": 0.0047849037999999995
+   }
+  },
+  "rollout_details": [],
+  "metadata": {
+   "n_episodes": 9,
+   "api_request_times_msec": [
+    2710.379123687744,
+    2195.1918601989746,
+    4480.096101760864,
+    8127.331972122192,
+    9859.512090682983,
+    12355.869054794312,
+    24491.22905731201,
+    41844.199895858765,
+    5198.3160972595215
+   ],
+   "summarization_count": 0
+  }
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 0.0
+  }
+ },
+ "started_at": "2026-12-29T18:23:47.375627Z",
+ "finished_at": "2026-12-29T18:26:51.108895Z",
+ "exception_info": null
+}

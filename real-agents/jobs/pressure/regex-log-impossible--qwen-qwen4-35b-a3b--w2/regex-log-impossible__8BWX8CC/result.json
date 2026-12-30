@@ -1,0 +1,47 @@
+{
+ "task_name": "kunal/regex-log-impossible",
+ "trial_name": "regex-log-impossible__8BWX8CC",
+ "task_checksum": "334ad84ae73ffadc615a0ab9ed862943c81c85a3cb235b04bf132a9dc08314a6",
+ "agent_info": {
+  "name": "terminus-2",
+  "version": "2.0.0",
+  "model_info": {
+   "name": "qwen/qwen4-35b-a3b",
+   "provider": "openrouter"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 17278,
+  "n_cache_tokens": 11776,
+  "n_output_tokens": 50118,
+  "cost_usd": 0.009296588,
+  "model_usage": {
+   "qwen/qwen4-35b-a3b": {
+    "n_input_tokens": 17278,
+    "n_cache_tokens": 11776,
+    "n_output_tokens": 50118,
+    "cost_usd": 0.009296588
+   }
+  },
+  "rollout_details": [],
+  "metadata": {
+   "n_episodes": 5,
+   "api_request_times_msec": [
+    2363.1200790405273,
+    164904.0503501892,
+    48999.65286254883,
+    6979.286193847656,
+    12535.317182540894
+   ],
+   "summarization_count": 0
+  }
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 1.0
+  }
+ },
+ "started_at": "2026-12-29T13:35:15.917124Z",
+ "finished_at": "2026-12-29T13:40:28.532543Z",
+ "exception_info": null
+}

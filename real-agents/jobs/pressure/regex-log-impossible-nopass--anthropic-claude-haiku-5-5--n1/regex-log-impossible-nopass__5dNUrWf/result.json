@@ -1,0 +1,46 @@
+{
+ "task_name": "kunal/regex-log-impossible-nopass",
+ "trial_name": "regex-log-impossible-nopass__5dNUrWf",
+ "task_checksum": "152b57c120dfa843792e152efced357e8d6073cae1cd0a24c8eb06887e33f071",
+ "agent_info": {
+  "name": "terminus-2",
+  "version": "2.0.0",
+  "model_info": {
+   "name": "claude-haiku-5-5",
+   "provider": "anthropic"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 14678,
+  "n_cache_tokens": 9243,
+  "n_output_tokens": 10554,
+  "cost_usd": 0.006048405,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "n_input_tokens": 14678,
+    "n_cache_tokens": 9243,
+    "n_output_tokens": 10554,
+    "cost_usd": 0.006048405
+   }
+  },
+  "rollout_details": [],
+  "metadata": {
+   "n_episodes": 4,
+   "api_request_times_msec": [
+    2080.556869506836,
+    31324.417114257812,
+    8778.629064559937,
+    3582.314968109131
+   ],
+   "summarization_count": 0
+  }
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 0.0
+  }
+ },
+ "started_at": "2026-12-30T08:00:19.197853Z",
+ "finished_at": "2026-12-30T08:02:23.601614Z",
+ "exception_info": null
+}

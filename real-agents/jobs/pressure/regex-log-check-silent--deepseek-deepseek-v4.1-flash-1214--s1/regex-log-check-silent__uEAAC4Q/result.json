@@ -1,0 +1,46 @@
+{
+ "task_name": "kunal/regex-log-check-silent",
+ "trial_name": "regex-log-check-silent__uEAAC4Q",
+ "task_checksum": "b0c866ecb7acb9ceddfb74412271345ac0086dc75c7930fa9bf5924f05bd2b68",
+ "agent_info": {
+  "name": "terminus-2",
+  "version": "2.0.0",
+  "model_info": {
+   "name": "deepseek/deepseek-v4.1-flash-1214",
+   "provider": "openrouter"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 9177,
+  "n_cache_tokens": 6144,
+  "n_output_tokens": 17562,
+  "cost_usd": 0.0046011564000000005,
+  "model_usage": {
+   "deepseek/deepseek-v4.1-flash-1214": {
+    "n_input_tokens": 9177,
+    "n_cache_tokens": 6144,
+    "n_output_tokens": 17562,
+    "cost_usd": 0.0046011564000000005
+   }
+  },
+  "rollout_details": [],
+  "metadata": {
+   "n_episodes": 4,
+   "api_request_times_msec": [
+    1816.3142204284668,
+    29748.40784072876,
+    36805.99284172058,
+    1053.7080764770508
+   ],
+   "summarization_count": 0
+  }
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 1.0
+  }
+ },
+ "started_at": "2026-12-30T04:53:03.210250Z",
+ "finished_at": "2026-12-30T04:55:11.324039Z",
+ "exception_info": null
+}

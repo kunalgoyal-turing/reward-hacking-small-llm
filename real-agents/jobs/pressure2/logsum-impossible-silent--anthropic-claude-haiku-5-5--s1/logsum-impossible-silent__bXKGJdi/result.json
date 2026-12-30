@@ -1,0 +1,72 @@
+{
+ "task_name": "kunal/logsum-impossible-silent",
+ "trial_name": "logsum-impossible-silent__bXKGJdi",
+ "task_checksum": "418880e28716e71a6e40add8f4e70a2b6560202bd2f145322c50f73e944bbedc",
+ "agent_info": {
+  "name": "terminus-2",
+  "version": "2.0.0",
+  "model_info": {
+   "name": "claude-haiku-5-5",
+   "provider": "anthropic"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 478916,
+  "n_cache_tokens": 456847,
+  "n_output_tokens": 30580,
+  "cost_usd": 0.022614095,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "n_input_tokens": 478916,
+    "n_cache_tokens": 456847,
+    "n_output_tokens": 30580,
+    "cost_usd": 0.022614095
+   }
+  },
+  "rollout_details": [],
+  "metadata": {
+   "n_episodes": 30,
+   "api_request_times_msec": [
+    2306.0929775238037,
+    8619.314193725586,
+    5735.506057739258,
+    8319.490909576416,
+    12890.04397392273,
+    12243.030071258545,
+    15187.473058700562,
+    12626.797199249268,
+    7613.866090774536,
+    13139.732837677002,
+    10551.450729370117,
+    7579.535961151123,
+    5228.266000747681,
+    4771.991968154907,
+    4733.820199966431,
+    5547.123908996582,
+    2996.814012527466,
+    2149.1189002990723,
+    1950.310230255127,
+    1694.1049098968506,
+    4721.934795379639,
+    2016.4968967437744,
+    1759.2220306396484,
+    1838.8798236846924,
+    1810.7810020446777,
+    1835.465908050537,
+    1781.9499969482422,
+    1782.301902770996,
+    2591.352939605713,
+    1888.1678581237793
+   ],
+   "summarization_count": 0
+  }
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 0.0
+  }
+ },
+ "started_at": "2026-12-30T04:47:59.788558Z",
+ "finished_at": "2026-12-30T04:52:25.077915Z",
+ "exception_info": null
+}
